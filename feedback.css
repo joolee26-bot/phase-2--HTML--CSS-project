@@ -1,0 +1,138 @@
+ * {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+ }
+
+ body {
+    background-color: lightcyan;
+    margin: 0;
+}
+
+    h1 {
+    color: white;
+    background-color: black;
+    text-align: center;
+    margin: 0px;
+    padding: 30px;
+    box-sizing: border-box;
+    font-size: 20px;
+}
+
+nav ul li { 
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 15px;
+}
+nav {
+    background-color: #0f766e;
+    padding: 15px;
+    margin: 0;
+     box-shadow: 0 3px 8px grey;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+      text-decoration: none;
+      font-weight: bold;
+      color: aliceblue;
+      font-size: 20px;
+      padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+}
+
+button {
+    color: black;
+    background-color: lightyellow;
+    border-radius: 10px;
+    font-size: 20px;
+    border-style: solid;
+    box-shadow: 0 3px 8px grey;
+    cursor: pointer;
+}
+button:hover {
+    color: black;
+    background-color: lightcoral;
+    border-radius: 5px;
+}
+form { 
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+footer {
+    color: white;
+    background-color: black;
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+}
+@media screen and (max-width: 768px) {
+
+    h1 {
+        font-size: 18px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 8px 0;
+    }
+
+    nav ul li a {
+        font-size: 18px;
+    }
+
+    form {
+        width: 90%;
+        padding: 15px;
+        font-size: 18px;
+
+    }
+
+    input,
+    textarea,
+    select {
+        width: 100%;
+        box-sizing: border-box;
+        margin-top: 5px;
+        margin-bottom: 10px;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        font-size: 18px;
+    }
+
+    footer {
+        font-size: 16px;
+        padding: 15px;
+    }
+}
+
+
+
